@@ -20,7 +20,7 @@ These pictures are not photos. The preview tools in this repository drew them on
 
 **This project is offered as it is, and nobody maintains it.** Questions and pull requests will probably get no answer. You are free to copy it and change it.
 
-This exact build has been compiled, but it has not been run on a watch yet.
+This build was flashed and started on a watch: it reaches the launcher with a clean log. In that test nobody looked at the screen, and the two apps were not opened. Talk worked as a USB microphone on an iPad and a Mac in the firmware it was taken from; Monitor has not been tried on a watch.
 
 The same author's app that turns the watch into an eye is in another repository: [Irisling](https://github.com/yunho7687/irisling).
 
