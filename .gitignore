@@ -1,0 +1,25 @@
+# Build
+build/
+cmake-build-*/
+
+# Fetched by fetch_repos.py and by the component manager of ESP-IDF
+/components/
+managed_components/
+
+# Made from sdkconfig.defaults
+sdkconfig
+sdkconfig.old
+
+# Copies of the flash of a watch: they hold its Wi-Fi passwords
+backup/
+/*.bin
+
+# Python
+.venv/
+__pycache__/
+
+# Editors and macOS
+.cache/
+.vscode/
+*.code-workspace
+.DS_Store
